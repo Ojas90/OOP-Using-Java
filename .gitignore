@@ -1,0 +1,27 @@
+# IntelliJ IDEA
+.idea/
+*.iml
+out/
+
+# Eclipse
+.classpath
+.project
+.settings/
+.metadata/
+
+# Java compiled files
+*.class
+bin/
+target/
+build/
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.*
+
+# Operating system
+.DS_Store
+Thumbs.db
